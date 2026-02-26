@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tycoon Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Tycoon Game</h1>
+    </header>
+    <main>
+        <div id="basic-resources" style="display:flex; flex-direction:column;">
+            <div id="wood" style="margin-right:20px;">
+                <button id="get-wood" style="min-width:100px;">Get wood</button>
+                <span id="wood-count" style="margin-left:10px;">{{ basic_resources['wood'] }}</span>
+            </div>
+            <div id="stone" style="margin-right:20px;">
+                <button id="get-stone" style="min-width:100px;">Get stone</button>
+                <span id="stone-count" style="margin-left:10px;">{{ basic_resources['stone'] }}</span>
+            </div>
+            <div id="gold" style="margin-right:20px;">
+                <button id="get-gold" style="min-width:100px;">Get gold</button>
+                <span id="gold-count" style="margin-left:10px;">{{ basic_resources['gold'] }}</span>
+            </div>
+        </div>
+    </main>
+    <!-- <footer>
+        <p>&copy; 2023 Tycoon Game. All rights reserved.</p>
+    </footer> -->
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>
