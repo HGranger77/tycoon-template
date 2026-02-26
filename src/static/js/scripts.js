@@ -22,11 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Handle button click
         button.addEventListener('click', () => {
-            fetch(`/api/get-${resource}`, { method: 'POST' })
+            fetch(`/api/increment-${resource}`, { method: 'POST' })
                 .then(r => r.json())
                 .then(data => {
                     if (!data.success) {
-                        console.error(`get-${resource} failed`, data);
+                        console.error(`increment-${resource} failed`, data);
                     }
                 })
                 .catch(err => console.error('fetch error', err));
